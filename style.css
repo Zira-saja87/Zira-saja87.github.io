@@ -1,25 +1,25 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #e8f5e9;
-  color: #2e7d32;
+  background-color: #fef9f5;
+  color: #5d4037;
   margin: 40px;
 }
 
 h1 {
-  color: #1e7a34;
+  color: #5a3e2b;
   text-align: left;
 }
 
 h2 {
-  color: #1e7a34;
+  color: #5a3e2b;
 }
 
 a {
-  color: #1e7a34;
+  color: #8d5a2b;
 }
 
 button {
-  background-color: #fef9f5;
+  background-color: #a67c52;
   color: white;
   border: none;
   padding: 8px 15px;
