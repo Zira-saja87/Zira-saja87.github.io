@@ -1,32 +1,32 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #00008;
-  color: #333;
+  background-color: #e8f5e9;
+  color: #2e7d32;
   margin: 40px;
 }
 
 h1 {
-  color: #00008;
+  color: #1e7a34;
   text-align: left;
 }
 
 h2 {
-  color: #00008;
+  color: #1e7a34;
 }
 
 a {
-  color: blue;
+  color: #1e7a34;
 }
 
 button {
-  background-color: #00008;
+  background-color: #fef9f5;
   color: white;
   border: none;
   padding: 8px 15px;
   border-radius: 5px;
 }
 img {
-  width: 200px;
+  width: 350px;
   height: auto;
   border-radius: 10px;
 }
